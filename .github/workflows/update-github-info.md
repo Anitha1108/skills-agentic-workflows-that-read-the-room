@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -39,13 +40,14 @@ Read `notes/mona-notes.md` and follow its editorial guidance.
 Fetch and review these official sources:
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 ## Task
 
 1. Read the current `site/content/github-info.md`.
-2. Use the latest GitHub Blog and Changelog information to update the page with short, practical summaries.
+2. Use relevant updates from the GitHub Blog, GitHub Changelog, and Awesome Copilot workflows to update the page with short, practical summaries.
 3. Keep updates relevant to the page's existing themes and editorial angle.
-4. Mention the source whenever a change comes from the GitHub Blog or GitHub Changelog.
+4. Mention the source whenever a change comes from the GitHub Blog, GitHub Changelog, or Awesome Copilot workflows.
 5. Make only focused changes to `site/content/github-info.md`; do not modify other files.
 6. If there is no material, accurate update, call `noop` with a brief reason and make no pull request.
 
