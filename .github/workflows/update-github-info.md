@@ -37,7 +37,7 @@ Update `site/content/github-info.md` with recent, practical GitHub information f
 
 Read `notes/mona-notes.md` and follow its editorial guidance.
 
-Fetch and review these official sources:
+Use the `web-fetch` tool to fetch and review these official sources:
 - https://github.blog/latest/
 - https://github.blog/changelog/
 - https://awesome-copilot.github.com/workflows/
